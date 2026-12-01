@@ -1,1 +1,38 @@
+name: Actualizar DAZN F1 cada 3 horas
+
+on:
+  schedule:
+    # Se ejecuta cada 3 horas (00:00, 03:00, 06:00, 09:00, 12:00, 15:00, 18:00, 21:00 UTC)
+    - cron: '0 */3 * * *'
+  # Te permite darle clic a un botón para probarlo ahora mismo sin esperar 3 horas
+  workflow_dispatch:
+
+jobs:
+  actualizar-canal:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Configurar identidad del bot
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Ejecutar actualizador de DAZN F1
+        run: python update_dazn.py
+
+      - name: Subir cambios si el link cambió
+        run: |
+          git add -A
+          git diff --quiet && git diff --cached --quiet || (git commit -m "Actualización automática DAZN F1 [skip ci]" && git push)
 
