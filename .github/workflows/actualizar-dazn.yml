@@ -1,10 +1,10 @@
-name: Actualizar DAZN F1 cada 3 horas
+name: Actualizar DAZN F1 cada 10 minutos
 
 on:
   schedule:
-    # Se ejecuta cada 3 horas (00:00, 03:00, 06:00, 09:00, 12:00, 15:00, 18:00, 21:00 UTC)
-    - cron: '0 */3 * * *'
-  # Te permite darle clic a un botón para probarlo ahora mismo sin esperar 3 horas
+    # Se ejecuta cada 10 minutos (00, 10, 20, 30, 40, 50 de cada hora)
+    - cron: '*/10 * * * *'
+  # Habilita el botón manual para probarlo cuando quieras
   workflow_dispatch:
 
 jobs:
@@ -28,10 +28,10 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-      - name: Ejecutar actualizador de DAZN F1
+      - name: Ejecutar script de actualización
         run: python update_dazn.py
 
-      - name: Subir cambios si el link cambió
+      - name: Subir cambios si el enlace cambió
         run: |
           git add -A
-          git diff --quiet && git diff --cached --quiet || (git commit -m "Actualización automática DAZN F1 [skip ci]" && git push)
+          git diff --quiet && git diff --cached --quiet || (git commit -m "Actualización automática DAZN F1 desde Pelisjuana [skip ci]" && git push)
