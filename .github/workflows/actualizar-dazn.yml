@@ -1,10 +1,10 @@
-name: Actualizar DAZN F1 cada 3 horas
+name: Actualizar DAZN F1 cada hora
 
 on:
   schedule:
-    # Se ejecuta al minuto 0 de cada 3 horas
-    - cron: '0 */3 * * *'
-  # Habilita el botón "Run workflow" para probarlo cuando quieras
+    # Se ejecuta al minuto 0 de cada hora (01:00, 02:00, 03:00, etc.)
+    - cron: '0 * * * *'
+  # Habilita el botón manual para probarlo cuando quieras
   workflow_dispatch:
 
 jobs:
@@ -34,4 +34,4 @@ jobs:
       - name: Subir cambios si el enlace cambió
         run: |
           git add -A
-          git diff --quiet && git diff --cached --quiet || (git commit -m "Actualización automática DAZN F1 [skip ci]" && git push)
+          git diff --quiet && git diff --cached --quiet || (git commit -m "Actualización automática DAZN F1 desde Pelisjuana [skip ci]" && git push)
