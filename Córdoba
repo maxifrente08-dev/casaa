@@ -810,7 +810,7 @@ https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8?Playl
 #EXTINF:-1 tvg-name="Urbana Más" group-title="Buenos Aires" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/330/senal-urbana.d52b4af5.png", URBANA MÁS 
 https://stmv1.voxtvhd.com.br/urbanamas/urbanamas/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 tvg-id="AlternaTV" tvg-name="ALTERNA TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ27PXoGgp57tKX3wNaEQLff_tEYMbFBR_G78db7dfFbg&s=10" group-title="Argentina | Nacional",ALTERNA TV
+EXTINF:-1 tvg-id="AlternaTV" tvg-name="ALTERNA TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ27PXoGgp57tKX3wNaEQLff_tEYMbFBR_G78db7dfFbg&s=10" group-title="Argentina | Nacional",ALTERNA TV
 https://tv.alterna.ar/stream/hls/live.m3u8
 
 
