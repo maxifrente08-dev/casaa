@@ -148,12 +148,12 @@ http://cdn-zapster-ros.trapemn.tv:1935/zapster-transco/Canal5Rosario.stream/play
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
 http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/TelefeHD.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="mov-Telefe.ar" tvg-name="Telefe.ar" tvg-logo="http://terraplay.serveftp.com:80/images/6vVC8oR2k5TsloUBRMP8B6s6UXYRYZQFfoXftBNB-n6_qNO575k_H78wdAGFQyHkVlbcMmCGvvkYNwVmPUjxYg.png" group-title="Argentina",TELEFE opc2
+#EXTINF:-1 tvg-id="mov-Telefe.ar" tvg-name="Telefe.ar" tvg-logo="http://terraplay.serveftp.com:80/images/6vVC8oR2k5TsloUBRMP8B6s6UXYRYZQFfoXftBNB-n6_qNO575k_H78wdAGFQyHkVlbcMmCGvvkYNwVmPUjxYg.png" group-title="Argentina",TELEFE opc22
 #EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.15G77 (iPhone; U; CPU OS 11_4_1 like Mac OS X; en_us)
 #EXTHTTP:{"User-Agent":"SparkleTV/1.9.1 (Chromecast, Android 14) (Chromecast, Android 14)"}
 #EXTVLCOPT:http-user-agent=SparkleTV/1.9.1 (Chromecast, Android 14)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
-https://nuvia.jns.lol/api/proxy/hls/lwWyJA0OkYIDAE2s4n2Sjm8L1_QKXdAKlnbTXn49vKo?token=zMI3uDcIKGopL0MAub7iN6ffW7XyVUvbn-V24fu6aj4vmi5JQOnvC-oZA86a1nMJJIiEyfBN_qhTvNEoJFhO1vduXXc05v8sPzZaL3l4RAukR0p3Z57ubwnARK6m2vre1H1aRRHFF7asgd6RKu9z-EpSF4u4Ar-DLfk0wj_9UT0VjiwkdRu_Orx9t0RwgWn4mdCltQGajf6PVJAb4_RJZ4Y1C-dRMUWmSeaMcjjf4tTKOdXHyQc2lqVqhZn3G3Ws-c7Bk5yjHOi5mA41aT6e9hJL_ahWj-XHpoJgS7mFlruzg1jNwrRmhI6GJEvJE9u9N7BdjnucmqhWMYk9VJCTqKd-nph_2zKVdqAG0UVXD_BKhExMtxbD850c4B0s7ivpwEEGtFbchPVJWbJBQ3T5DVT3difqsnznGorOQIbFE-iOtOPg25micxCSWfacfhYJWVWcRW_U0CCztp7rsZjx3g7LCCNIHnrw_pY1iQ4Uyy-C1QXNtsafgGaw_2j5WMxfRC4KduJ5orMJ5WXXvb35OA2LQh9f-lxEHhgLsp1uaMIcZGiAyTYzUNYrE2fQabDKJxyNtNltX8YWqzV2kYFAwswFpCNzE-GqQPgwREpOX9UcvNoMpezou8eU0rkibfoG3uBXwJMLnx2CKUglQtHkk0MjovmPAUPvLbRlFK6PJTdSUxdmwYmlgi4RWPiiJrFofCZZ3PK3DajkH1GfMz_3P_KakDpN6zWjaMbLGSwvZY1hGAl1-ZVQQQybJT01_duqN-SMPc_AvVxdw51EB5HH3ffZ5Sy_OudYfP0hXkyKYLGKook5K4mOkgXj7diXJUhubIwIshJlh0hQATwO6ACFcWwhTnLW1cw9yzcT7rGoqnMJe7Yw0TxX-qV81M5qayn4AjKqmgb-mwRZt0K0p-HbbT-cprBEMFMvYmAINve0omxmKSKyMNOfRAjSBnUce3OjOI-GIZ-UV4mrubJ2362IIQHgnfclEKLyNri6nS0KoQbH_iOboWXW_B6bEX8Q254eBfmFobJR095EgOSgr-PVWmCnTA7_rkRLoRoSvcTNEclnNH44iSxaYlTYHsY0GyvXJdejNzdhps-caN28fhEDNLl-ttc
+http://ts1.tvcluboficial.com/ts/AR_Telefe/_3701413.m3u8
 
 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
