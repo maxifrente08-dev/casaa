@@ -261,7 +261,8 @@ https://jmp2.uk/plu-5dd6dc7480e3550009133d4a.m3u8
 
 #EXTINF:-1 tvg-name="NBA Fast Channel", NBA  CHANNEL 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
-http://206.212.242.21:8080/live/yE6zCZvWsg/8808243690/22501.ts?thanos1975
+http://23.237.104.106:8080/USA_NBA/tracks-v1a1/mono.m3u8
+
 
 
 #EXTINF:-1 tvg-id="RedBullTV" tvg-name="RED BULL TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5Pa_nyWGYrziSWNIOoJKX5kL05ogmmOqS2bBop-OXuw&s=10" group-title="Deportes",RED BULL TV 
