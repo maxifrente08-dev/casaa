@@ -1,26 +1,26 @@
 #EXTM3U
 
-#EXTINF:-1 group-title="Argentina", Telefe
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0c659a49c7e74e0ea972f80435ae9954:178ee00cd1b28e8cd67564fd242a217d
+#EXTINF:-1 group-title="Argentina", Telefe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; Moto G Play) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.157 Mobile Safari/537.36
 https://ciades.providers.com.ar/TELEFE/index.mpd?dvr_window_length=30
 
-#EXTINF:-1 group-title="Argentina", América TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0dbf670ea1084843ae856f13b1739eca:76e10b838963427d1b5651b6d6285db7
+#EXTINF:-1 group-title="Argentina", América TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; Moto G Play) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.157 Mobile Safari/537.36
 https://ciades.providers.com.ar/AMERICA/index.mpd?dvr_window_length=30
 
-#EXTINF:-1 group-title="Noticias", CNN
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7f4360b847194ee2adb68514ca6a7be8:e101556e5e9fcd240403e98bd33e0c4a
+#EXTINF:-1 group-title="Noticias", CNN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; Moto G Play) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.157 Mobile Safari/537.36
 https://ciades.providers.com.ar/CNN/index.mpd?dvr_window_length=30
 
-#EXTINF:-1 group-title="Noticias", A24
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b72f8e51e29c4ac18c24101afbcfffc0:42bada901fda76701b1f7d925bd08856
+#EXTINF:-1 group-title="Noticias", A24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; Moto G Play) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.157 Mobile Safari/537.36
 https://ciades.providers.com.ar/A24/index.mpd?dvr_window_length=30
 
