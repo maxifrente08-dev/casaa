@@ -153,7 +153,7 @@ http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/TelefeHD.stream/playlist.m3u8
 #EXTHTTP:{"User-Agent":"SparkleTV/1.9.1 (Chromecast, Android 14) (Chromecast, Android 14)"}
 #EXTVLCOPT:http-user-agent=SparkleTV/1.9.1 (Chromecast, Android 14)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
-http://ts1.tvcluboficial.com/ts/AR_Telefe/_3701413.m3u8
+http://ts1.tvcluboficial.com/ts/AR_Telefe/_3701413.ts
 
 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
