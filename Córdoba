@@ -249,9 +249,10 @@ https://stream1.sersat.com/hls/garagetv.m3u8
 https://jmp2.uk/plu-67a52cd4ec91870008a62164.m3u8
 
 
-EXTINF:-1 tvg-name="Canal de Tenis 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd1lsFGkrGmv2Nbj9iCN7UHZ78EwZhJweVpg&s", CANAL DE TENIS
+#EXTINF:-1 tvg-name="Canal de Tenis 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd1lsFGkrGmv2Nbj9iCN7UHZ78EwZhJweVpg&s", CANAL DE TENIS
 #EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.15G77 (iPhone; U; CPU OS 11_4_1 like Mac OS X; en_us)
-https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3995-6761f91555e174e95ccc4e4c.m3u8?includeAllStreams=1&x-plex-product=Plex+Mediaverse&x-plex-token=dHYy65fboxaJFhtV-4bE&auto=0
+https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist/amg01935-amg01935c1-amgplt0165/playlist.m3u8
+
 
 
 #EXTINF:-1 tvg-id="5dd6dc7480e3550009133d4a" tvg-logo="https://images.pluto.tv/channels/5dd6dc7480e3550009133d4a/colorLogoPNG.png", VELOCIDAD 
