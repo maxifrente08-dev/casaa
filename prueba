@@ -2,49 +2,49 @@
 
 #EXTINF:-1 group-title="Argentina", Telefe
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"0c659a49c7e74e0ea972f80435ae9954":"178ee00cd1b28e8cd67564fd242a217d"}
+#KODIPROP:inputstream.adaptive.license_key=0c659a49c7e74e0ea972f80435ae9954:178ee00cd1b28e8cd67564fd242a217d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; Moto G Play) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.157 Mobile Safari/537.36
 https://ciades.providers.com.ar/TELEFE/index.mpd?dvr_window_length=30
 
 #EXTINF:-1 group-title="Argentina", América TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"0dbf670ea1084843ae856f13b1739eca":"76e10b838963427d1b5651b6d6285db7"}
+#KODIPROP:inputstream.adaptive.license_key=0dbf670ea1084843ae856f13b1739eca:76e10b838963427d1b5651b6d6285db7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; Moto G Play) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.157 Mobile Safari/537.36
 https://ciades.providers.com.ar/AMERICA/index.mpd?dvr_window_length=30
 
 #EXTINF:-1 group-title="Noticias", CNN
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"7f4360b847194ee2adb68514ca6a7be8":"e101556e5e9fcd240403e98bd33e0c4a"}
+#KODIPROP:inputstream.adaptive.license_key=7f4360b847194ee2adb68514ca6a7be8:e101556e5e9fcd240403e98bd33e0c4a
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; Moto G Play) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.157 Mobile Safari/537.36
 https://ciades.providers.com.ar/CNN/index.mpd?dvr_window_length=30
 
 #EXTINF:-1 group-title="Noticias", A24
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"b72f8e51e29c4ac18c24101afbcfffc0":"42bada901fda76701b1f7d925bd08856"}
+#KODIPROP:inputstream.adaptive.license_key=b72f8e51e29c4ac18c24101afbcfffc0:42bada901fda76701b1f7d925bd08856
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; Moto G Play) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.157 Mobile Safari/537.36
 https://ciades.providers.com.ar/A24/index.mpd?dvr_window_length=30
 
 #EXTINF:-1 group-title="Noticias", Canal 26
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"65efb1eeac3d42c48b0429e51d1707c7":"287dceaf16ea2f0dcd943e6fefb009e4"}
+#KODIPROP:inputstream.adaptive.license_key=65efb1eeac3d42c48b0429e51d1707c7:287dceaf16ea2f0dcd943e6fefb009e4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; Moto G Play) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.157 Mobile Safari/537.36
 https://ciades.providers.com.ar/CANAL26/index.mpd?dvr_window_length=30
 
 #EXTINF:-1 group-title="Argentina", TV Pública
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"966637bc7b93469dbc11f1e3e47ae1b1":"9f6d7c829f83851ded182f8486a298bd"}
+#KODIPROP:inputstream.adaptive.license_key=966637bc7b93469dbc11f1e3e47ae1b1:9f6d7c829f83851ded182f8486a298bd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; Moto G Play) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.157 Mobile Safari/537.36
 https://ciades.providers.com.ar/TVPUBLICA/index.mpd?dvr_window_length=30
 
 #EXTINF:-1 group-title="Noticias", Crónica TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"07d860b0d4e94a568671014685f4d7af":"83d180ec315ada84c2f9c9064664374a"}
+#KODIPROP:inputstream.adaptive.license_key=07d860b0d4e94a568671014685f4d7af:83d180ec315ada84c2f9c9064664374a
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; Moto G Play) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.157 Mobile Safari/537.36
 https://ciades.providers.com.ar/CRONICATV/index.mpd?dvr_window_length=30
 
 #EXTINF:-1 group-title="Noticias", TN
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"56cdad17841e477a9755db0ac6f51a6b":"994107d6f0afa4dfdd42b805b88a653f"}
+#KODIPROP:inputstream.adaptive.license_key=56cdad17841e477a9755db0ac6f51a6b:994107d6f0afa4dfdd42b805b88a653f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 9; Moto G Play) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.157 Mobile Safari/537.36
 https://ciades.providers.com.ar/TN/index.mpd?dvr_window_length=30
 
